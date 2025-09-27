@@ -1,0 +1,56 @@
+# RAG Agent 配置文件
+app:
+  name: "RAG Agent"
+  version: "0.1.0"
+  debug: true
+  host: "0.0.0.0"
+  port: 8000
+
+# LLM配置
+llm:
+  provider: "qwen"  # 使用Qwen API
+  model_name: "qwen-plus"
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  api_key: "sk-68705ba2134148fd9641f06e6accfd36"
+  temperature: 0.7
+  max_tokens: 2048
+  timeout: 30
+
+# 向量数据库配置
+vector_db:
+  type: "chroma"
+  host: "localhost"
+  port: 8001
+  collection_name: "rag_documents"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  chunk_size: 1000
+  chunk_overlap: 200
+  persist_directory: "./data/chroma"
+
+# 文件监控配置
+file_monitor:
+  enabled: true
+  recursive: true
+  scan_interval: 300
+
+# 搜索配置
+search:
+  semantic_weight: 0.7
+  keyword_weight: 0.3
+  max_results: 50
+  rerank_top_k: 20
+
+# 数据库配置
+database:
+  url: "sqlite+aiosqlite:///./data/rag_agent.db"
+  echo: false
+
+# MCP配置
+mcp:
+  enabled: true
+  server_name: "rag-agent-tools"
+  tools:
+    file_operations: true
+    search_operations: true
+    rag_operations: true
+  stdio_mode: true

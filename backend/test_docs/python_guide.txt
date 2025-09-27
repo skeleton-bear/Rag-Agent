@@ -1,0 +1,43 @@
+Python编程指南
+
+Python是一种高级、解释型的编程语言，以其简洁的语法和强大的功能而闻名。
+
+## 语言特点
+
+- **简洁易读**：Python的语法接近自然语言
+- **跨平台**：支持Windows、macOS、Linux等系统
+- **丰富的库**：拥有庞大的第三方库生态系统
+- **面向对象**：支持面向对象编程范式
+
+## 核心概念
+
+### 数据类型
+- 数字：int, float, complex
+- 字符串：str
+- 列表：list
+- 元组：tuple
+- 字典：dict
+- 集合：set
+
+### 控制结构
+- 条件语句：if, elif, else
+- 循环：for, while
+- 异常处理：try, except, finally
+
+## 常用库
+
+### 数据科学
+- NumPy：数值计算
+- Pandas：数据分析
+- Matplotlib：数据可视化
+- Scikit-learn：机器学习
+
+### Web开发
+- Django：全栈Web框架
+- Flask：轻量级Web框架
+- FastAPI：现代高性能API框架
+
+### 其他
+- Requests：HTTP库
+- BeautifulSoup：网页解析
+- OpenCV：计算机视觉

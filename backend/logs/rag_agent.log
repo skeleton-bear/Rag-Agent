@@ -1,0 +1,182 @@
+2025-09-13 15:39:05 | INFO     | __main__:main:50 - 启动RAG Agent后端服务...
+2025-09-13 15:39:05 | INFO     | __main__:main:59 - Python版本: 3.11.5
+2025-09-13 15:39:05 | INFO     | __main__:main:67 - 启动FastAPI服务器...
+2025-09-13 15:39:20 | INFO     | src.services.file_service:_initialize_database:74 - 文件服务数据库初始化完成
+2025-09-13 15:39:50 | INFO     | src.core.vector_store:_load_model:125 - 成功加载嵌入模型: sentence-transformers/all-MiniLM-L6-v2
+2025-09-13 15:39:51 | INFO     | src.core.vector_store:_initialize:209 - 创建新Chroma集合: rag_documents
+2025-09-13 15:39:51 | INFO     | src.core.vector_store:_initialize:640 - 向量存储管理器初始化成功: chroma
+2025-09-13 15:39:51 | ERROR    | __main__:main:82 - 服务启动失败: cannot import name 'FileOperation' from 'src.models.file_models' (/home/bear/rag_agent/backend/src/models/file_models.py)
+2025-09-13 15:39:51 | INFO     | __main__:main:85 - RAG Agent后端服务已关闭
+2025-09-13 16:07:29 | INFO     | __main__:main:50 - 启动RAG Agent后端服务...
+2025-09-13 16:07:29 | INFO     | __main__:main:59 - Python版本: 3.11.5
+2025-09-13 16:07:29 | INFO     | __main__:main:67 - 启动FastAPI服务器...
+2025-09-13 16:07:32 | INFO     | src.services.file_service:_initialize_database:74 - 文件服务数据库初始化完成
+2025-09-13 16:07:39 | INFO     | src.core.vector_store:_load_model:125 - 成功加载嵌入模型: sentence-transformers/all-MiniLM-L6-v2
+2025-09-13 16:07:40 | INFO     | src.core.vector_store:_initialize:203 - 使用现有Chroma集合: rag_documents
+2025-09-13 16:07:40 | INFO     | src.core.vector_store:_initialize:640 - 向量存储管理器初始化成功: chroma
+2025-09-13 16:07:40 | INFO     | src.core.mcp_tools:<module>:20 - Using official MCP SDK
+2025-09-13 16:07:40 | INFO     | src.api.main:lifespan:24 - 启动RAG Agent API服务...
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:initialize:39 - 开始初始化服务容器...
+2025-09-13 16:07:40 | INFO     | src.core.retriever:initialize_retriever:620 - 高级检索器初始化完成
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:_setup_service_dependencies:90 - 服务依赖关系配置完成
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:_start_background_services:101 - 后台服务启动检查完成
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:initialize:73 - 服务容器初始化完成
+2025-09-13 16:07:40 | INFO     | src.api.main:lifespan:29 - RAG Agent API服务启动完成
+2025-09-13 16:07:40 | INFO     | src.api.main:lifespan:37 - 关闭RAG Agent API服务...
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:shutdown:139 - 开始关闭服务容器...
+2025-09-13 16:07:40 | INFO     | src.core.file_monitor:stop_monitoring:254 - 文件监控已停止
+2025-09-13 16:07:40 | INFO     | src.services.search_service:clear_cache:554 - 搜索缓存已清除
+2025-09-13 16:07:40 | INFO     | src.api.dependencies:shutdown:151 - 服务容器关闭完成
+2025-09-13 16:07:40 | INFO     | src.api.main:lifespan:39 - RAG Agent API服务已关闭
+2025-09-13 16:07:40 | INFO     | __main__:main:85 - RAG Agent后端服务已关闭
+2025-09-13 16:09:37 | INFO     | __main__:main:50 - 启动RAG Agent后端服务...
+2025-09-13 16:09:37 | INFO     | __main__:main:59 - Python版本: 3.11.5
+2025-09-13 16:09:37 | INFO     | __main__:main:67 - 启动FastAPI服务器...
+2025-09-13 16:09:40 | INFO     | src.services.file_service:_initialize_database:74 - 文件服务数据库初始化完成
+2025-09-13 16:09:47 | INFO     | src.core.vector_store:_load_model:125 - 成功加载嵌入模型: sentence-transformers/all-MiniLM-L6-v2
+2025-09-13 16:09:47 | INFO     | src.core.vector_store:_initialize:203 - 使用现有Chroma集合: rag_documents
+2025-09-13 16:09:47 | INFO     | src.core.vector_store:_initialize:640 - 向量存储管理器初始化成功: chroma
+2025-09-13 16:09:48 | INFO     | src.core.mcp_tools:<module>:20 - Using official MCP SDK
+2025-09-13 16:09:48 | INFO     | src.api.main:lifespan:24 - 启动RAG Agent API服务...
+2025-09-13 16:09:48 | INFO     | src.api.dependencies:initialize:39 - 开始初始化服务容器...
+2025-09-13 16:09:48 | INFO     | src.core.retriever:initialize_retriever:620 - 高级检索器初始化完成
+2025-09-13 16:09:48 | INFO     | src.api.dependencies:_setup_service_dependencies:90 - 服务依赖关系配置完成
+2025-09-13 16:09:48 | INFO     | src.api.dependencies:_start_background_services:101 - 后台服务启动检查完成
+2025-09-13 16:09:48 | INFO     | src.api.dependencies:initialize:73 - 服务容器初始化完成
+2025-09-13 16:09:48 | INFO     | src.api.main:lifespan:29 - RAG Agent API服务启动完成
+2025-09-13 16:10:35 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/health
+2025-09-13 16:10:35 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/health - 状态码: 200 - 处理时间: 0.001s
+2025-09-13 16:11:42 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message
+2025-09-13 16:11:42 | INFO     | src.api.endpoints.chat:send_message:78 - 收到聊天消息: 你好，请简单介绍一下RAG技术...
+2025-09-13 16:11:52 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message - 状态码: 200 - 处理时间: 9.585s
+2025-09-13 16:12:16 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/health
+2025-09-13 16:12:16 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/health - 状态码: 200 - 处理时间: 0.001s
+2025-09-13 16:12:17 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message
+2025-09-13 16:12:17 | INFO     | src.api.endpoints.chat:send_message:78 - 收到聊天消息: 你好，请简单介绍一下自己...
+2025-09-13 16:12:19 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message - 状态码: 200 - 处理时间: 2.135s
+2025-09-13 16:12:20 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/index
+2025-09-13 16:12:20 | INFO     | src.api.endpoints.files:index_directory:84 - 开始索引目录: test_documents
+2025-09-13 16:12:20 | ERROR    | src.api.endpoints.files:index_directory:112 - 目录索引失败: 404: 目录不存在
+2025-09-13 16:12:20 | WARNING  | src.api.main:http_exception_handler:128 - HTTP异常: 500 - 索引失败: 404: 目录不存在
+2025-09-13 16:12:20 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/index - 状态码: 500 - 处理时间: 0.001s
+2025-09-13 16:12:21 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/search
+2025-09-13 16:12:21 | INFO     | src.api.endpoints.files:search_files:124 - 搜索文件: 机器学习
+2025-09-13 16:12:21 | INFO     | src.services.file_service:search_files:341 - 文件搜索完成，找到 0 个结果
+2025-09-13 16:12:21 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/search - 状态码: 200 - 处理时间: 0.003s
+2025-09-13 16:12:22 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/search/semantic
+2025-09-13 16:12:22 | INFO     | src.api.endpoints.search:semantic_search:198 - 执行语义搜索: 人工智能和深度学习...
+2025-09-13 16:12:23 | INFO     | src.services.search_service:semantic_search:108 - 语义搜索完成，找到 0 个结果
+2025-09-13 16:12:23 | INFO     | src.api.endpoints.search:semantic_search:243 - 语义搜索完成: 0 个结果
+2025-09-13 16:12:23 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/search/semantic - 状态码: 200 - 处理时间: 0.476s
+2025-09-13 16:12:24 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:12:24 | INFO     | src.api.endpoints.chat:ask_question:187 - 收到问答请求: 什么是机器学习？它有什么应用？...
+2025-09-13 16:12:24 | ERROR    | src.api.endpoints.chat:ask_question:203 - 问答处理失败: 'QAAgent' object has no attribute 'generate_qa_response'
+2025-09-13 16:12:24 | WARNING  | src.api.main:http_exception_handler:128 - HTTP异常: 500 - 问答失败: 'QAAgent' object has no attribute 'generate_qa_response'
+2025-09-13 16:12:24 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 500 - 处理时间: 0.003s
+2025-09-13 16:12:25 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/search/advanced
+2025-09-13 16:12:25 | ERROR    | src.api.main:log_requests:101 - API错误: POST http://localhost:8000/search/advanced - 错误: 未找到服务: retriever - 处理时间: 0.002s
+2025-09-13 16:12:25 | ERROR    | src.api.main:global_exception_handler:113 - 未处理的异常: 未找到服务: retriever
+2025-09-13 16:12:26 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message/stream
+2025-09-13 16:12:26 | INFO     | src.api.endpoints.chat:send_message_stream:125 - 收到流式聊天请求: 请用一句话介绍什么是RAG技术...
+2025-09-13 16:12:26 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message/stream - 状态码: 200 - 处理时间: 0.417s
+2025-09-13 16:12:28 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/admin/status
+2025-09-13 16:12:31 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/admin/status - 状态码: 200 - 处理时间: 2.765s
+2025-09-13 16:20:47 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/index
+2025-09-13 16:20:47 | INFO     | src.api.endpoints.files:index_directory:84 - 开始索引目录: /home/bear/rag_agent/backend/test_docs
+2025-09-13 16:20:47 | INFO     | src.services.file_service:index_directory:128 - 目录索引完成: /home/bear/rag_agent/backend/test_docs, 成功: 2/2
+2025-09-13 16:20:47 | INFO     | src.api.endpoints.files:index_directory:108 - 目录索引完成: 2/2 成功
+2025-09-13 16:20:47 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/index - 状态码: 200 - 处理时间: 0.602s
+2025-09-13 16:21:03 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/search
+2025-09-13 16:21:03 | INFO     | src.api.endpoints.files:search_files:124 - 搜索文件: 机器学习
+2025-09-13 16:21:03 | INFO     | src.services.file_service:search_files:341 - 文件搜索完成，找到 0 个结果
+2025-09-13 16:21:03 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/search - 状态码: 200 - 处理时间: 0.003s
+2025-09-13 16:21:15 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/search/semantic
+2025-09-13 16:21:15 | INFO     | src.api.endpoints.search:semantic_search:198 - 执行语义搜索: 机器学习...
+2025-09-13 16:21:15 | INFO     | src.services.search_service:semantic_search:108 - 语义搜索完成，找到 0 个结果
+2025-09-13 16:21:15 | INFO     | src.api.endpoints.search:semantic_search:243 - 语义搜索完成: 0 个结果
+2025-09-13 16:21:15 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/search/semantic - 状态码: 200 - 处理时间: 0.021s
+2025-09-13 16:21:23 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:21:23 | INFO     | src.api.endpoints.chat:ask_question:187 - 收到问答请求: 什么是机器学习？...
+2025-09-13 16:21:23 | ERROR    | src.api.endpoints.chat:ask_question:203 - 问答处理失败: 'QAAgent' object has no attribute 'generate_qa_response'
+2025-09-13 16:21:23 | WARNING  | src.api.main:http_exception_handler:128 - HTTP异常: 500 - 问答失败: 'QAAgent' object has no attribute 'generate_qa_response'
+2025-09-13 16:21:23 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 500 - 处理时间: 0.001s
+2025-09-13 16:21:54 | INFO     | __main__:main:50 - 启动RAG Agent后端服务...
+2025-09-13 16:21:54 | INFO     | __main__:main:59 - Python版本: 3.11.5
+2025-09-13 16:21:54 | INFO     | __main__:main:67 - 启动FastAPI服务器...
+2025-09-13 16:21:58 | INFO     | src.services.file_service:_initialize_database:74 - 文件服务数据库初始化完成
+2025-09-13 16:22:05 | INFO     | src.core.vector_store:_load_model:125 - 成功加载嵌入模型: sentence-transformers/all-MiniLM-L6-v2
+2025-09-13 16:22:05 | INFO     | src.core.vector_store:_initialize:203 - 使用现有Chroma集合: rag_documents
+2025-09-13 16:22:05 | INFO     | src.core.vector_store:_initialize:640 - 向量存储管理器初始化成功: chroma
+2025-09-13 16:22:06 | INFO     | src.core.mcp_tools:<module>:20 - Using official MCP SDK
+2025-09-13 16:22:06 | INFO     | src.api.main:lifespan:24 - 启动RAG Agent API服务...
+2025-09-13 16:22:06 | INFO     | src.api.dependencies:initialize:39 - 开始初始化服务容器...
+2025-09-13 16:22:06 | INFO     | src.core.retriever:initialize_retriever:620 - 高级检索器初始化完成
+2025-09-13 16:22:06 | INFO     | src.api.dependencies:_setup_service_dependencies:89 - 服务依赖关系配置完成
+2025-09-13 16:22:06 | INFO     | src.api.dependencies:_start_background_services:100 - 后台服务启动检查完成
+2025-09-13 16:22:06 | INFO     | src.api.dependencies:initialize:72 - 服务容器初始化完成
+2025-09-13 16:22:06 | INFO     | src.api.main:lifespan:29 - RAG Agent API服务启动完成
+2025-09-13 16:22:21 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:22:21 | INFO     | src.api.endpoints.chat:ask_question:196 - 收到问答请求: 什么是机器学习？...
+2025-09-13 16:22:23 | INFO     | src.agents.qa_agent:analyze_question:101 - 问题分析完成: factual, 置信度: 0.6
+2025-09-13 16:22:23 | INFO     | src.services.rag_service:semantic_search:182 - 语义搜索完成，找到 0 个相关片段
+2025-09-13 16:22:23 | INFO     | src.agents.qa_agent:retrieve_context:145 - 上下文检索完成，找到 0 个相关片段
+2025-09-13 16:22:23 | INFO     | src.api.endpoints.chat:ask_question:210 - 问答完成，置信度: 0.0
+2025-09-13 16:22:23 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 200 - 处理时间: 2.168s
+2025-09-13 16:22:40 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:22:40 | INFO     | src.api.endpoints.chat:ask_question:196 - 收到问答请求: 什么是机器学习？...
+2025-09-13 16:22:42 | INFO     | src.agents.qa_agent:analyze_question:101 - 问题分析完成: factual, 置信度: 0.6
+2025-09-13 16:22:42 | INFO     | src.services.rag_service:semantic_search:182 - 语义搜索完成，找到 0 个相关片段
+2025-09-13 16:22:42 | INFO     | src.agents.qa_agent:retrieve_context:145 - 上下文检索完成，找到 0 个相关片段
+2025-09-13 16:22:42 | INFO     | src.api.endpoints.chat:ask_question:210 - 问答完成，置信度: 0.0
+2025-09-13 16:22:42 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 200 - 处理时间: 2.392s
+2025-09-13 16:22:51 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/health
+2025-09-13 16:22:51 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/health - 状态码: 200 - 处理时间: 0.001s
+2025-09-13 16:22:52 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message
+2025-09-13 16:22:52 | INFO     | src.api.endpoints.chat:send_message:78 - 收到聊天消息: 你好，请简单介绍一下自己...
+2025-09-13 16:22:54 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message - 状态码: 200 - 处理时间: 1.601s
+2025-09-13 16:22:55 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/index
+2025-09-13 16:22:55 | INFO     | src.api.endpoints.files:index_directory:84 - 开始索引目录: test_documents
+2025-09-13 16:22:55 | ERROR    | src.api.endpoints.files:index_directory:112 - 目录索引失败: 404: 目录不存在
+2025-09-13 16:22:55 | WARNING  | src.api.main:http_exception_handler:128 - HTTP异常: 500 - 索引失败: 404: 目录不存在
+2025-09-13 16:22:55 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/index - 状态码: 500 - 处理时间: 0.003s
+2025-09-13 16:22:56 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/search
+2025-09-13 16:22:56 | INFO     | src.api.endpoints.files:search_files:124 - 搜索文件: 机器学习
+2025-09-13 16:22:56 | INFO     | src.services.file_service:search_files:341 - 文件搜索完成，找到 0 个结果
+2025-09-13 16:22:56 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/search - 状态码: 200 - 处理时间: 0.003s
+2025-09-13 16:22:57 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/search/semantic
+2025-09-13 16:22:57 | INFO     | src.api.endpoints.search:semantic_search:198 - 执行语义搜索: 人工智能和深度学习...
+2025-09-13 16:22:57 | INFO     | src.services.search_service:semantic_search:108 - 语义搜索完成，找到 0 个结果
+2025-09-13 16:22:57 | INFO     | src.api.endpoints.search:semantic_search:243 - 语义搜索完成: 0 个结果
+2025-09-13 16:22:57 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/search/semantic - 状态码: 200 - 处理时间: 0.085s
+2025-09-13 16:22:58 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:22:58 | INFO     | src.api.endpoints.chat:ask_question:196 - 收到问答请求: 什么是机器学习？它有什么应用？...
+2025-09-13 16:23:03 | INFO     | src.agents.qa_agent:analyze_question:101 - 问题分析完成: factual, 置信度: 0.6
+2025-09-13 16:23:03 | INFO     | src.services.rag_service:semantic_search:182 - 语义搜索完成，找到 0 个相关片段
+2025-09-13 16:23:03 | INFO     | src.agents.qa_agent:retrieve_context:145 - 上下文检索完成，找到 0 个相关片段
+2025-09-13 16:23:03 | INFO     | src.api.endpoints.chat:ask_question:210 - 问答完成，置信度: 0.0
+2025-09-13 16:23:03 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 200 - 处理时间: 5.155s
+2025-09-13 16:23:04 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/search/advanced
+2025-09-13 16:23:04 | ERROR    | src.api.main:log_requests:101 - API错误: POST http://localhost:8000/search/advanced - 错误: 未找到服务: retriever - 处理时间: 0.001s
+2025-09-13 16:23:04 | ERROR    | src.api.main:global_exception_handler:113 - 未处理的异常: 未找到服务: retriever
+2025-09-13 16:23:05 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message/stream
+2025-09-13 16:23:05 | INFO     | src.api.endpoints.chat:send_message_stream:130 - 收到流式聊天请求: 请用一句话介绍什么是RAG技术...
+2025-09-13 16:23:05 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message/stream - 状态码: 200 - 处理时间: 0.268s
+2025-09-13 16:23:07 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/admin/status
+2025-09-13 16:23:09 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/admin/status - 状态码: 200 - 处理时间: 1.887s
+2025-09-13 16:24:22 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/message
+2025-09-13 16:24:22 | INFO     | src.api.endpoints.chat:send_message:78 - 收到聊天消息: 你好，请简单介绍一下自己...
+2025-09-13 16:24:25 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/message - 状态码: 200 - 处理时间: 2.326s
+2025-09-13 16:24:25 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/files/index
+2025-09-13 16:24:25 | INFO     | src.api.endpoints.files:index_directory:84 - 开始索引目录: /home/bear/rag_agent/backend/test_docs
+2025-09-13 16:24:25 | INFO     | src.services.file_service:index_directory:128 - 目录索引完成: /home/bear/rag_agent/backend/test_docs, 成功: 2/2
+2025-09-13 16:24:25 | INFO     | src.api.endpoints.files:index_directory:108 - 目录索引完成: 2/2 成功
+2025-09-13 16:24:25 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/files/index - 状态码: 200 - 处理时间: 0.004s
+2025-09-13 16:24:25 | INFO     | src.api.main:log_requests:85 - API请求: POST http://localhost:8000/chat/qa
+2025-09-13 16:24:25 | INFO     | src.api.endpoints.chat:ask_question:196 - 收到问答请求: 什么是人工智能？...
+2025-09-13 16:24:27 | INFO     | src.agents.qa_agent:analyze_question:101 - 问题分析完成: factual, 置信度: 0.6
+2025-09-13 16:24:27 | INFO     | src.services.rag_service:semantic_search:182 - 语义搜索完成，找到 0 个相关片段
+2025-09-13 16:24:27 | INFO     | src.agents.qa_agent:retrieve_context:145 - 上下文检索完成，找到 0 个相关片段
+2025-09-13 16:24:27 | INFO     | src.api.endpoints.chat:ask_question:210 - 问答完成，置信度: 0.0
+2025-09-13 16:24:27 | INFO     | src.api.main:log_requests:91 - API响应: POST http://localhost:8000/chat/qa - 状态码: 200 - 处理时间: 2.449s
+2025-09-13 16:24:27 | INFO     | src.api.main:log_requests:85 - API请求: GET http://localhost:8000/admin/status
+2025-09-13 16:24:29 | INFO     | src.api.main:log_requests:91 - API响应: GET http://localhost:8000/admin/status - 状态码: 200 - 处理时间: 2.240s
